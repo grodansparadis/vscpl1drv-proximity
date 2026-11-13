@@ -1,0 +1,15 @@
+# Changes in vscpl1drv-proximity
+
+Every change that goes into a release is listed here, newest release first.
+Add each change under **Unreleased** when it is made. When a release is
+tagged, rename **Unreleased** to the version and date, and start a new
+**Unreleased** section above it.
+
+## Unreleased
+
+- Updated sub (54b3e67)
+- Added submodule (6fd64c3)
+- Moved from main repo. (b20ebbd)
+- Initial commit (bd5348a)
+
+No release has been tagged yet.
