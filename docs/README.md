@@ -10,4 +10,4 @@ for Bluetooth proximity (`bluetooth/linux/btproximity.c`, adapted from BlueZ's
 See [State and alternatives](state.md).
 
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB. MIT license.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB. MIT license.
